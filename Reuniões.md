@@ -12,8 +12,8 @@ A segunda será segmentada por slot (não-contínua), estará ligada à terceira
 
 A terceira será continua e terá o GND comum.
 
-## 04/05/2019
-Discutimos primariamente o modo de identificaçao da de controle na mesa.
+## 20/04/2019
+Discutimos primariamente o modo de identificação da de controle na mesa.
 
 Criamos [um sketch](https://github.com/raulhackerclub/RHi-hacker/tree/master/reunioes/2019-04-20/MP1) para testar a identificação de uma peça.
 A mesa foi montada com uma trilha em 5v e outra em GND.
