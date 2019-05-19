@@ -1,3 +1,27 @@
+## 18/05/2019
+Confirmamos a nova estrutura de trilhas da mesa e montamos o primeiro slot (incluindo novo posicionamento do LED), concluímos que a tampa precisará ser fechada caindo de cima em vez de escorregando por guias, e vimos que o modo de fixação dos terminais do resistor da peça precisará de redesign. Foi também feita uma introdução do github e seu wiki, além do diagrama inicial de estados para a mesa e robô feito por Pablo.
+
+### Novas trilhas
+As trilhas desenhadas por Zeca foram montadas por Marcelo, e nós soldamos as devidas conexões dos resistores e LEDs para o primeiro slot. Vimos que a organização de cabos ficou razoável e tudo funcionou como esperado, pelo menos na estrutura :)
+
+### Novo LED
+Foi decidido que os LEDs deverão ser instalados diretamente na mesa em vez da tampa. Isto facilita as suas conexões e diminui estresse nos terminais. Foi decidido que os LEDs serão soldados à uma barra de pinos com terminais, o qual será preso no fundo da mesa com furos e cola quente. O LED apontará direto para cima e será visível através de um furo na tampa.
+
+### Fechamento da tampa
+Como as conexões dos LEDs precisam estar afixadas à base ao invés da tampa, está será refeita para ser fechada a partir de cima. Ela pode simplesmente entrar verticalmente na sua posição ou ser acionada a partir de uma dobradiça num dos lados. A primeira forma foi a escolhida por ser mais simples e não causar problemas extra.
+
+### Terminais da peça
+Temos visto com o tempo que o modo de afixação dos terminais da peça é problemático. Hoje ficou claro que não será possível continuar sem um redesign porque ele falha em se conectar com os terminais da mesa 80% das vezes.
+
+Atualmente, o resistor reside dentro da tampa de plástico, seus terminais são colocados pra fora por buracos e então enrolados e feitos em duas esferas de solda.
+O problema é que estas esferas de solda se provam muito difíceis de formar conexões sólidas com a fita condutora da mesa.
+
+Ficamos de pensar em soluções alternativas de como fazer esta conexão funcionar de maneira robusta, e apresentá-las na próxima reunião.
+
+
+
+
+
 ## 04/05/2019
 Discutimos primariamente sobre a comunicação wireless e a estrutura física da mesa de controle.
 
