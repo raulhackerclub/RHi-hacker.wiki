@@ -2,7 +2,7 @@
 Confirmamos a nova estrutura de trilhas da mesa e montamos o primeiro slot (incluindo novo posicionamento do LED), concluímos que a tampa precisará ser fechada caindo de cima em vez de escorregando por guias, e vimos que o modo de fixação dos terminais do resistor da peça precisará de redesign. Foi também feita uma introdução do github e seu wiki, além do diagrama inicial de estados para a mesa e robô feito por Pablo.
 
 ### Novas trilhas
-As trilhas desenhadas por Zeca foram montadas por Marcelo, e nós soldamos as devidas conexões dos resistores e LEDs para o primeiro slot. Vimos que a organização de cabos ficou razoável e tudo funcionou como esperado, pelo menos na estrutura :)
+[As trilhas desenhadas por Zeca](https://raw.githubusercontent.com/raulhackerclub/RHi-hacker/master/imagens/novas-trilhas.jpg) foram montadas por Marcelo, e nós soldamos as devidas conexões dos resistores e LEDs para o primeiro slot. Vimos que a organização de cabos ficou razoável e tudo funcionou como esperado, pelo menos na estrutura :)
 
 ### Novo LED
 Foi decidido que os LEDs deverão ser instalados diretamente na mesa em vez da tampa. Isto facilita as suas conexões e diminui estresse nos terminais. Foi decidido que os LEDs serão soldados à uma barra de pinos com dois terminais, o qual será preso no fundo da mesa com furos e cola quente. O LED apontará direto para cima e será visível através de um furo na tampa.
