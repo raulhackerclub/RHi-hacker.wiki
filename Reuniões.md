@@ -20,7 +20,7 @@ Ficamos de pensar em soluções alternativas de como fazer esta conexão funcion
 
 ### Github, Wiki e Diagrama de estados
 Foi apresentado o modo de uso padrão do github e seu wiki.
-Também foram apresentados os [Diagramas de estado da Mesa e do Robô](https://github.com/raulhackerclub/RHi-hacker/wiki/Reuni%C3%B5es) (feitos no LucidChart) que servirão para montar a lógica baseada em uma máquina de estados finitos. 
+Também foram apresentados os [Diagramas de estado da Mesa e do Robô](https://www.lucidchart.com/invitations/accept/8a791653-fb02-462a-b9c3-4112b5f84ff8) (feitos no LucidChart) que servirão para montar a lógica baseada em uma máquina de estados finitos. 
 
 
 ## 04/05/2019
