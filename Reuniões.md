@@ -1,3 +1,7 @@
+## 15/06/2019
+
+## 01/06/2019
+
 ## 18/05/2019
 Confirmamos a nova estrutura de trilhas da mesa e montamos o primeiro slot (incluindo novo posicionamento do LED), concluímos que a tampa precisará ser fechada caindo de cima em vez de escorregando por guias, e vimos que o modo de fixação dos terminais do resistor da peça precisará de redesign. Foi também feita uma introdução do github e seu wiki, além do diagrama inicial de estados para a mesa e robô feito por Pablo.
 
