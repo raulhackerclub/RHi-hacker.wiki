@@ -1,3 +1,7 @@
+## 29/06/2019
+Zeca e Pablo estudaram o [https://github.com/raulhackerclub/RHi-hacker/blob/master/diagrams/sequence_diagram_RHi-hacker.drawio](diagrama de sequência da mesa) e iniciaram um diagrama para o Robô.
+Ele foi [revisado](https://github.com/raulhackerclub/RHi-hacker/commit/0fec23830bb9a392054c6a811b0125c59c4df7ca) de forma a remover partes desnecessárias.
+
 ## 15/06/2019
 
 ## 01/06/2019
